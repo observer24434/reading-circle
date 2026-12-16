@@ -1,0 +1,11 @@
+{
+  "name": "دورة القراءة",
+  "short_name": "دورة القراءة",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2a2740",
+  "theme_color": "#2a2740",
+  "lang": "ar",
+  "dir": "rtl"
+}
